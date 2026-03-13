@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-discount: #ff2741;
+  --font-sans: "Klein", sans-serif;
+  --color-primary: #182a42;
+  --color-secondary: #8090a4;
+  --color-oldPrice: #8090a4;
+  --color-price-from: #003181;
+  --color-price-to: #2288ed;
+  --color-border: #ebebeb;
+  --color-lightBlue: #e8f4ff;
+}
+
+@font-face {
+  font-family: "Klein";
+  src: url("./assets/fonts/Klein-Regular.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Klein";
+  src: url("./assets/fonts/Klein-Medium.otf") format("opentype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Klein";
+  src: url("./assets/fonts/Klein-Bold.otf") format("opentype");
+  font-weight: 700;
+}
+
+.price-gradient {
+  background: linear-gradient(to right, #003181, #2288ed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
